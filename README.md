@@ -1,6 +1,6 @@
 # WeatherNow 🌤
 
-A beautiful, real-time weather app built with React + Vite.
+WeatherNow is a real-time weather web app built with React + Vite. It features a celestial space theme with a canvas-based twinkling starfield, shooting stars, and a centered 3D Earth. The interface uses premium glassmorphic styling, interactive 3D card tilt, and a cohesive neon cyan and sky blue color palette for maximum visual appeal.
 
 ## Features
 - 🔍 Search any city worldwide
@@ -34,4 +34,5 @@ The app will be available at `http://localhost:5173`
 - React 18
 - Vite 6
 - OpenWeatherMap API
+- HTML5 Canvas (twinkling starfield)
 - Vanilla CSS with glassmorphism design
